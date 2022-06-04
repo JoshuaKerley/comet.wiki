@@ -1,4 +1,4 @@
-Class Diagram Wiki
+Class Diagram
 
 Last updated on May 4, 2022
 
